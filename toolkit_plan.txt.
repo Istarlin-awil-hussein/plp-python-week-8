@@ -1,0 +1,25 @@
+
+PERSONAL MINI-TOOLKIT PLAN
+
+TOOL 1: SIMPLE CALCULATOR
+This tool allows users to add, subtract, multiply and divide two numbers.
+Concepts: Variables, input, conditionals and f-strings.
+
+TOOL 2: TO-DO LIST
+This tool allows users to add, view and remove tasks.
+Concepts: Lists, loops and conditionals.
+
+TOOL 3: NUMBER CHECKER
+This tool checks whether a number is even or odd.
+Concepts: Variables, conditionals and f-strings.
+
+MENU TEXT
+
+Welcome to My Personal Mini-Toolkit!
+
+1. Simple Calculator
+2. To-Do List
+3. Number Checker
+4. Quit
+
+Enter your choice:
